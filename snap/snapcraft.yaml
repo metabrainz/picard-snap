@@ -155,9 +155,9 @@ parts:
 
   pyqt6:
     plugin: nil
-    source: https://files.pythonhosted.org/packages/61/5f/39d2cf3eabc36006a5c87df6e1ed34928025b4a1768d752859bf404ec341/pyqt6-6.12.1.tar.gz
+    source: https://files.pythonhosted.org/packages/7d/3a/3292d889d083f3edc9604d1a3d9c9b8d418239657c81eb93d55922cc0ae3/pyqt6-6.12.2.tar.gz
     source-type: tar
-    source-checksum: sha256/17bb18b3ae953ab54b23026291ecea2579b028597b56c281a752c8ed66dd1a58
+    source-checksum: sha256/204397b3bdb604f675f196701136891aad757484945b76a69d6545819d07c903
     build-packages:
       - libvulkan-dev
       - libxkbcommon-dev
